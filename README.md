@@ -76,6 +76,7 @@ STEP 10: Prepare the drawing sheet
 Once the model is complete, choose Drawing > From Design from the workspace menu. Select 
 ISO as the standard, mm as the unit and a suitable sheet size, then place the views so that the 
 model is converted into a drawing sheet following the ISO standard.
+
 ## OUTPUT:
 <img width="1113" height="766" alt="3 2" src="https://github.com/user-attachments/assets/7c7cda0a-67bb-42e6-acf3-f7cafbe93094" />
 
